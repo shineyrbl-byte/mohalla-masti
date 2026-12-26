@@ -1,5 +1,7 @@
 # Mohalla Masti
 
+**[Play here](https://mohalla-masti.vercel.app)**
+
 Four tiny games from one very nosy building. They run entirely in the browser: no server, no keys, nothing to install.
 
 | Game | You play | The trick |
